@@ -33,5 +33,10 @@ int main()
     fclose(in);
     fclose(out);
 
+    in = fopen("F1.txt", "rb");
+    fseek(in, 0, SEEK_END);
+    long size1 = ftell(in);
+    fclose(in);
+
     return 0;
 }
