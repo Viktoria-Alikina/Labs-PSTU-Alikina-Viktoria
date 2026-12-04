@@ -8,6 +8,19 @@ int main()
     char buf[max];
     in = fopen("F1.txt", "r");
     out = fopen("F2.txt", "w");
+    if (in == NULL || out == NULL)
+    {
+        cout << "Error opening file" << endl;
+        if (in != NULL)
+        {
+            fclose(in);
+        }
+        if (out != NULL)
+        {
+            fclose(out);
+        }
+        return 1;
+    }
 
     return 0;
 }
