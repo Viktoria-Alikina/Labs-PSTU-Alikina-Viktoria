@@ -43,5 +43,7 @@ int main()
     long size2 = ftell(out);
     fclose(out);
 
+    cout << "F1 file size: " << size1 << " bytes" << endl;
+    cout << "F2 file size: " << size2 << " bytes" << endl;
     return 0;
 }
