@@ -21,6 +21,17 @@ int main()
         }
         return 1;
     }
+    int num = 1;
+    while (fgets(buf, max, in) != NULL)
+    {
+        if (num % 2 == 0)
+        {
+            fputs(buf, out);
+        }
+        num ++;
+    }
+    fclose(in);
+    fclose(out);
 
     return 0;
 }
