@@ -70,5 +70,13 @@ int main()
         cout << "Incorrect element number" << endl;
     }
 
+    cout << "Array: ";
+    for (int i = 0; i < n; i++)
+    {
+        cout << mas[i] << " ";
+    }
+    cout << endl;
+    delete[] mas;
+
     return 0;
 }
