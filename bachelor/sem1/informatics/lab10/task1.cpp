@@ -12,5 +12,12 @@ int main()
         return 0;
     }
 
+    int* mas = new int[n];
+    cout << "Enter the array elements:" << endl;
+    for (int i = 0; i < n; i++)
+    {
+        cin >> mas[i];
+    }
+
     return 0;
 }
