@@ -43,5 +43,32 @@ int main()
         cout << "Incorrect element number" << endl;
     }
 
+    int p, x;
+    cout << "Enter the element number to be added: ";
+    cin >> p;
+    cout << "Enter a new element: ";
+    cin >> x;
+
+    if (p >= 1 && p <= n + 1)
+    {
+        int* mas3 = new int[n + 1];
+        for (int i = 0; i < p - 1; i++)
+        {
+            mas3[i] = mas[i];
+        }
+        mas3[p - 1] = x;
+        for (int i = p; i < n + 1; i++)
+        {
+            mas3[i] = mas[i - 1];
+        }
+        delete[] mas;
+        mas = mas3;
+        n++;
+    }
+    else
+    {
+        cout << "Incorrect element number" << endl;
+    }
+
     return 0;
 }
