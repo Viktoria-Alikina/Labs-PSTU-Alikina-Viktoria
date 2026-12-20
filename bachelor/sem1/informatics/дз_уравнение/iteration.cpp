@@ -4,7 +4,7 @@
 
 using namespace std;
 
-double f(double x)
+double F(double x)
 {
     return 3 * sin(sqrt(x)) + 0.35 * x - 3.8;
 }
@@ -12,7 +12,7 @@ double iteration(double (*func)(double), double a, double b, double eps)
 {
     double x0 = (a + b) / 2.0;
     double x1;
-    double g = 0.8;
+    double q = 0.8;
     int n = 0;
 
     do
@@ -39,6 +39,6 @@ int main()
 
     cout << fixed << setprecision(10);
     cout << "\nthe root of the equation" << root << endl;
-    cout << "check f(x): " << f(root) << endl;
+    cout << "check f(x): " << F(root) << endl;
     return 0;
 }
